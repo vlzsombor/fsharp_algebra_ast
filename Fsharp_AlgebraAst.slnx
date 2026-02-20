@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Fsharp_AlgebraAst/Fsharp_AlgebraAst.fsproj" />
+  <Project Path="SimpleAstTestXunit/SimpleAstTestXunit.fsproj" />
+</Solution>
